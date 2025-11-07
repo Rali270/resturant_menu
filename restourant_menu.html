@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Spoon</title>
+    <style>
+        body {
+            font-family: 'Verdana', sans-serif;
+            margin: 0;
+            background-color: #fffaf0;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            background-color: #ffefd5;
+            padding: 20px;
+        }
+        #header-img {
+            width: 100px;
+            border-radius: 50%;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #8b4513;
+            font-weight: bold;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        article {
+            border-bottom: 1px solid #d2b48c;
+            padding: 15px 0;
+        }
+        article img {
+            width: 200px;
+            border-radius: 10px;
+        }
+        h1, h2, h3 {
+            color: #8b4513;
+        }
+        form {
+            background-color: #fff8dc;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: auto;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input[type="number"] {
+            width: 60px;
+        }
+        textarea {
+            width: 100%;
+            height: 60px;
+        }
+        input[type="submit"] {
+            background-color: #8b4513;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            background-color: #ffefd5;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <img id="header-img" src="https://cdn.pixabay.com/photo/2023/03/06/14/19/cafe-7833566_1280.jpg" alt="The Cozy Spoon Logo">
+        <h1>The Cozy Spoon</h1>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#order-form">Order Form</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- MENU SECTION -->
+        <section id="menu">
+            <h2>Menu</h2>
+
+            <article>
+                <img src="https://cdn.pixabay.com/photo/2024/09/04/06/46/ai-generated-9020911_1280.jpg" alt="Pancakes">
+                <h3>Fluffy Pancake Stack</h3>
+                <p>Golden, buttery pancakes served with maple syrup and fresh berries. <em>$8.99</em></p>
+            </article>
+
+            <article>
+                <img src="https://cdn.pixabay.com/photo/2025/02/02/14/13/ai-generated-9376852_1280.jpg" alt="Avocado Toast">
+                <h3>Avocado Sunrise Toast</h3>
+                <p>Creamy avocado spread over whole grain toast, topped with a poached egg. <em>$9.50</em></p>
+            </article>
+
+            <article>
+                <img src="https://cdn.pixabay.com/photo/2024/03/29/19/01/ai-generated-8663473_1280.png" alt="Coffee Latte">
+                <h3>Vanilla Bean Latte</h3>
+                <p>Smooth espresso with steamed milk and a hint of vanilla. <em>$4.25</em></p>
+            </article>
+        </section>
+
+        <!-- ORDER FORM SECTION -->
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+
+            <form>
+                <!-- Quantity inputs -->
+                <label for="pancake-qty">Fluffy Pancake Stack (Qty):</label>
+                <input type="number" id="pancake-qty" name="pancake-qty" min="0" value="0">
+
+                <label for="toast-qty">Avocado Sunrise Toast (Qty):</label>
+                <input type="number" id="toast-qty" name="toast-qty" min="0" value="0">
+
+                <label for="latte-qty">Vanilla Bean Latte (Qty):</label>
+                <input type="number" id="latte-qty" name="latte-qty" min="0" value="0">
+
+                <!-- Add-ons -->
+                <h3>Add-ons</h3>
+                <label><input type="checkbox" name="addon" value="extra-syrup"> Extra Maple Syrup</label>
+                <label><input type="checkbox" name="addon" value="side-fruit"> Side of Fruit</label>
+                <label><input type="checkbox" name="addon" value="whipped-cream"> Whipped Cream</label>
+
+                <!-- Sides (radio) -->
+                <h3>Choose a Side</h3>
+                <label><input type="radio" name="side" value="hash-browns"> Hash Browns</label>
+                <label><input type="radio" name="side" value="salad"> Fresh Garden Salad</label>
+                <label><input type="radio" name="side" value="none" checked> None</label>
+
+                <!-- Special Requests -->
+                <label for="special-requests">Special Requests:</label>
+                <textarea id="special-requests" name="special-requests" placeholder="Allergies, extra napkins, etc."></textarea>
+
+                <!-- Submit -->
+                <input type="submit" value="Go To Checkout">
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Made with love by <strong>@ralitsadi42156<3</strong> 💖</p>
+    </footer>
+
+</body>
+</html>
